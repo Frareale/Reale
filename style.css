@@ -91,6 +91,11 @@ nav a:hover {
         gap: 50px;
     }
 
+     .services__list p {
+        color: #000;
+    }
+
+
     .services__image img {
         max-width: 100%;
     }
@@ -358,3 +363,4 @@ nav a:hover {
 .site-footer .location a:hover {
     opacity: 0.6;
 }
+
